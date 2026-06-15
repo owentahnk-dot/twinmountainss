@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Victoria Building | 51 Church Street, Kingston, NH</title>
+  <meta name="description" content="Commercial space at 51 Church Street, Kingston, NH, owned and managed by Twin Mountains Kingston.">
+  <link rel="icon" type="image/jpeg" href="tmk-badge.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="sections.css?v=3">
+</head>
+<body data-page="properties-details">
+
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="properties.html">Properties</a>
+        <span class="sep">/</span>
+        <span>The Victoria Building</span>
+      </nav>
+    </div>
+
+    <div class="container">
+      <!-- Gallery -->
+      <div class="gallery-main">
+        <img src="victoria-front.jpeg" alt="The Victoria Building, 51 Church Street, Kingston, NH">
+        <span class="chip">Commercial</span>
+      </div>
+      <div class="gallery-thumbs">
+        <img class="obj-top" src="victoria-side.jpeg" alt="Side view of The Victoria Building, 51 Church Street, Kingston, NH">
+      </div>
+
+      <!-- Header -->
+      <div class="detail-header">
+        <div>
+          <span class="label-sm property-card-location">Kingston, NH</span>
+          <h1 class="headline-lg">The Victoria Building</h1>
+          <div class="detail-meta">
+            <span>Commercial</span>
+            <span>51 Church Street, Kingston, NH 03848</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="details-layout section-tight" style="padding-top: 0;">
+        <div class="details-main">
+          <h2 class="headline-md">About This Property</h2>
+          <p>The Victoria Building is a commercial property located at 51 Church Street in Kingston, New Hampshire, offering office and commercial space in a highly visible location along Church Street.</p>
+
+          <h2 class="headline-md">Features</h2>
+          <ul class="amenities-grid">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Ample on-site parking</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Highly visible signage</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Flexible office / commercial space</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Accessible entrance</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Central Kingston location</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> On-site management</li>
+          </ul>
+
+          <h2 class="headline-md">Location</h2>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps?q=51+Church+Street,+Kingston,+NH+03848&output=embed" title="Map showing 51 Church Street, Kingston, NH 03848" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Contact Us</h3>
+            <p class="lede">Our team typically responds within one business day.</p>
+            <form onsubmit="return false">
+              <div class="field">
+                <label for="d-name">Name</label>
+                <input type="text" id="d-name" placeholder="Your full name">
+              </div>
+              <div class="field">
+                <label for="d-email">Email</label>
+                <input type="email" id="d-email" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label for="d-phone">Phone</label>
+                <input type="tel" id="d-phone" placeholder="(603) 000-0000">
+              </div>
+              <div class="field">
+                <label for="d-message">Message</label>
+                <textarea id="d-message" rows="3" placeholder="I&#39;d like to ask about this property..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+
+            <div class="manager-card">
+              <img src="tmk-badge.jpeg" alt="" class="manager-card-mark">
+              <div>
+                <strong>Twin Mountains Kingston</strong>
+                <span>Property Management Team</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="main.js?v=2"></script>
+</body>
+</html>

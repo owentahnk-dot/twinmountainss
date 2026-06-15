@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tenant Login | Twin Mountains Kingston</title>
+  <meta name="description" content="Sign in to your Twin Mountains Kingston tenant portal to pay rent, view lease details, and submit maintenance requests.">
+  <link rel="icon" type="image/jpeg" href="tmk-badge.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="sections.css?v=3">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body data-page="tenant-login">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="auth-section container">
+      <div class="auth-card">
+        <div class="auth-panel">
+          <div class="brand">
+            <img src="tmk-badge.jpeg" alt="" class="brand-mark" width="44" height="44">
+            <span class="brand-text">
+              <span class="brand-name">Twin Mountains Kingston</span>
+              <span class="brand-sub">Commercial &amp; Residential Real Estate</span>
+            </span>
+          </div>
+          <div class="auth-panel-copy">
+            <span class="eyebrow on-dark">Tenant Portal</span>
+            <h2>Everything about your tenancy, in one place.</h2>
+            <p>Pay rent, track maintenance requests, and review your lease documents anytime &mdash; from any device.</p>
+          </div>
+        </div>
+
+        <div class="auth-form-panel">
+          <h1 class="headline-md">Welcome back</h1>
+          <p>Sign in with the email address and password provided when your lease began.</p>
+
+          <form onsubmit="event.preventDefault(); window.location.href='tenant-dashboard.html';">
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input type="password" id="password" placeholder="&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;" required>
+            </div>
+            <div class="checkbox-row">
+              <label><input type="checkbox" id="remember"> Remember me</label>
+              <a href="#">Forgot password?</a>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+          </form>
+
+          <p class="auth-footer-note">New tenant? <a href="mailto:info@twinmountainskingston.com">Contact our leasing team</a> to set up portal access.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="main.js?v=2"></script>
+</body>
+</html>

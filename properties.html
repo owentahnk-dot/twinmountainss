@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties | Twin Mountains Kingston</title>
+  <meta name="description" content="Browse the commercial and residential properties owned and managed by Twin Mountains Kingston across Southern Maine and New Hampshire.">
+  <link rel="icon" type="image/jpeg" href="tmk-badge.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="sections.css?v=3">
+</head>
+<body data-page="properties">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Page hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Our Portfolio</span>
+        <h1 class="headline-lg">Properties across Southern Maine &amp; New Hampshire</h1>
+        <p class="lede centered">Commercial and residential properties owned and managed directly by our team &mdash; no third-party listings, no surprises.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Filters -->
+        <form class="filter-bar cols-3" onsubmit="return false">
+          <div class="field">
+            <label for="search">Search</label>
+            <input type="text" id="search" placeholder="Address or property name">
+          </div>
+          <div class="field">
+            <label for="type">Type</label>
+            <select id="type">
+              <option>Any</option>
+              <option>Commercial</option>
+              <option>Residential</option>
+              <option>Storage &amp; Land</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <select id="location">
+              <option>Any</option>
+              <option>Salem, NH</option>
+              <option>Kingston, NH</option>
+              <option>York, ME</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+
+        <div class="results-bar">
+          <span>Showing 4 of 4 properties</span>
+        </div>
+
+        <!-- Listings -->
+        <div class="property-grid">
+
+          <article class="card property-card">
+            <div class="property-card-media">
+              <img class="obj-top" src="hq-front.jpeg" alt="Twin Mountains Kingston HQ, 45 Stiles Rd, Salem, NH" loading="lazy">
+              <span class="chip">Headquarters</span>
+            </div>
+            <div class="property-card-body">
+              <span class="label-sm property-card-location">Salem, NH</span>
+              <h3>Twin Mountains Kingston HQ</h3>
+              <p>Headquarters and residential building in Salem, New Hampshire.</p>
+              <div class="property-card-footer">
+                <span class="property-card-address">45 Stiles Rd</span>
+                <a href="property-hq.html">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card property-card">
+            <div class="property-card-media">
+              <img src="victoria-front.jpeg" alt="The Victoria Building, 51 Church Street, Kingston, NH" loading="lazy">
+              <span class="chip">Commercial</span>
+            </div>
+            <div class="property-card-body">
+              <span class="label-sm property-card-location">Kingston, NH</span>
+              <h3>The Victoria Building</h3>
+              <p>Commercial office space in the heart of Kingston, New Hampshire.</p>
+              <div class="property-card-footer">
+                <span class="property-card-address">51 Church Street</span>
+                <a href="property-victoria.html">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card property-card">
+            <div class="property-card-media">
+              <img src="mainst-house.jpeg" alt="175 Main Street, Kingston, NH" loading="lazy">
+              <span class="chip">Residential</span>
+            </div>
+            <div class="property-card-body">
+              <span class="label-sm property-card-location">Kingston, NH</span>
+              <h3>175 Main Street</h3>
+              <p>Classic New England colonial home in Kingston, New Hampshire.</p>
+              <div class="property-card-footer">
+                <span class="property-card-address">175 Main Street</span>
+                <a href="property-mainst.html">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card property-card">
+            <div class="property-card-media">
+              <img src="millLane-cover.jpeg" alt="Storage facility at 44 Mill Lane, York, ME" loading="lazy">
+              <span class="chip">Storage &amp; Land</span>
+            </div>
+            <div class="property-card-body">
+              <span class="label-sm property-card-location">York, ME</span>
+              <h3>Mill Lane Storage Facility</h3>
+              <p>Multi-bay storage facility with outdoor equipment yard.</p>
+              <div class="property-card-footer">
+                <span class="property-card-address">44 Mill Lane</span>
+                <a href="property-millLane.html">View Details</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="main.js?v=2"></script>
+</body>
+</html>

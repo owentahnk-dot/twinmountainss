@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Illustration of the twin mountains over Kingston">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0e5fb"/>
+      <stop offset="1" stop-color="#eef6fb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="560" fill="url(#sky)"/>
+
+  <!-- distant range -->
+  <polygon points="0,360 110,210 230,360" fill="#9fcfb2" opacity="0.55"/>
+  <polygon points="160,360 300,180 460,360" fill="#9fcfb2" opacity="0.4"/>
+  <polygon points="380,360 520,230 640,360" fill="#9fcfb2" opacity="0.5"/>
+
+  <!-- twin mountains -->
+  <polygon points="230,420 410,80 590,420" fill="#1f4d38"/>
+  <polygon points="230,420 410,80 330,420" fill="#2d5a43"/>
+  <polygon points="40,420 230,150 420,420" fill="#3a674f"/>
+  <polygon points="40,420 230,150 175,420" fill="#4a7a60"/>
+
+  <!-- snow caps -->
+  <polygon points="410,80 442,142 378,142" fill="#ffffff"/>
+  <polygon points="230,150 256,202 204,202" fill="#ffffff"/>
+
+  <!-- tree line -->
+  <g fill="#14422d">
+    <polygon points="20,420 45,360 70,420"/>
+    <polygon points="55,420 80,350 105,420"/>
+    <polygon points="95,420 118,365 141,420"/>
+    <polygon points="470,420 495,355 520,420"/>
+    <polygon points="510,420 535,365 560,420"/>
+    <polygon points="555,420 578,358 601,420"/>
+  </g>
+
+  <!-- ground -->
+  <rect x="0" y="418" width="640" height="142" fill="#f4f1ea"/>
+  <rect x="0" y="418" width="640" height="6" fill="#e8eae9"/>
+</svg>
